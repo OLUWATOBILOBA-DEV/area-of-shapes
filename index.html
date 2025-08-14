@@ -1,0 +1,83 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-info text-white ">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A TRIANGLE</h1>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3 fw-bold fs-6 " placeholder="Base of the triangle" id="triangleInput1" >
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Height of the triangle" id="triangleInput2">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6 text-info " onclick="calculateTriangleArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 text-info " id="triangleDisplay" >Answer in cm²</button> 
+    </div>
+
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-success text-dark" >
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A SQUARE</h1>
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6  " placeholder="side of the square" id="squareInput">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6" onclick="calculateSquareArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5" id="squareDisplay">Answer in cm²</button> 
+    </div>
+
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-warning text-secondary">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A CIRCLE</h1>
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Radius of the circle" id="circleInput">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6 text-secondary" onclick="calculateCircleArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 text-secondary" id="circleDisplay">Answer in cm²</button> 
+    </div>
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-primary text-light ">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A QUADRILATERAL</h1>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3 fw-bold fs-6 " placeholder="Length of the quadrilateral" id="quadrilateralInput1" >
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Width of the quadrilateral" id="quadrilateralInput2">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6  " onclick="calculateQuadrilateralArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 " id="quadrilateralDisplay" >Answer in m²</button> 
+    </div>
+
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-danger text-black ">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A RHOMBUS</h1>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3 fw-bold fs-6 " placeholder="Diagonal1 of the rhombus" id="rhombusInput1" >
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Diagonal2 of the rhombus" id="rhombusInput2">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6  " onclick="calculateRhombusArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 " id="rhombusDisplay" >Answer in cm²</button> 
+    </div>
+
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-transparent text-black ">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A TRAPEZIUM</h1>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3 fw-bold fs-6 " placeholder="Base1 of the trapezium" id="trapeziumInput1" >
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Base2 of the trapezium" id="trapeziumInput2">
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Height of the trapezium" id="trapeziumInput3">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6  " onclick="calculateTrapeziumArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 " id="trapeziumDisplay" >Answer in cm²</button> 
+    </div>
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-danger text-white ">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A PARALLELOGRAM</h1>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3 fw-bold fs-6 " placeholder="Base of the parallelogram" id="parallelogramInput1" >
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Height of the parallelogram" id="parallelogramInput2">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6  " onclick="calculateParallelogramArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 " id="parallelogramDisplay" >Answer in cm²</button> 
+    </div>
+
+    <div class="container mx-auto p-lg-5 p-3 shadow mt-lg-5 mt-3 rounded-5 col-lg-5 bg-primary text-black ">
+        <h1 class="text-center fs-1 fw-bold"> AREA OF A BIM (BODY MASS INDEX)</h1>
+        <input type="number" class="form-control shadow-none form-control-sm w-100 my-3 fw-bold fs-6 " placeholder="Weight of the body" id="bodyMassIndexInput1" >
+        <input type="number" class="form-control shadow-none form-control-sm  w-100 my-3 fw-bold fs-6 " placeholder="Height of the Body" id="bodyMassIndexInput2">
+        <button class="btn btn-light my-2 w-25 me-5 fw-bold fs-6  " onclick="calculateBodyMassIndexArea()">EQUALS</button>
+        <button class="btn btn-light  my-2 w-50 fw-bold fs-6 ms-5 " id="bodyMassIndexDisplay" >Answer in kg/m²</button> 
+    </div>
+    
+</body>
+<script src="script.js"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bootstrap-5.3.6-dist/css/bootstrap.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+crossorigin="anonymous"></script>
+</html>
